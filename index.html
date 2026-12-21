@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101b2c">
+    <meta name="description" content="D3 English Rally — học tiếng Anh qua hành trình đua xe xuyên Việt và đấu trường tranh biện.">
+    <title>D3 English Rally — Chơi để giỏi tiếng Anh</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="D3 English Rally trang chủ">
+          <span class="brand-mark">D3</span>
+          <span class="brand-name">ENGLISH<span>RALLY</span></span>
+        </a>
+        <nav class="top-nav" aria-label="Điều hướng chính">
+          <a href="#games">Trò chơi</a>
+          <a href="#how-to-play">Cách chơi</a>
+        </nav>
+        <span class="team-pill"><span class="online-dot"></span> ĐỘI D3 · 3 THÀNH VIÊN</span>
+      </header>
+
+      <main>
+        <section class="hero" id="games">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="eyebrow-line"></span> ENGLISH LEARNING, LEVEL UP</div>
+            <h1>Mỗi câu nói<br>là một <span>nước đi.</span></h1>
+            <p class="hero-description">Chinh phục Việt Nam, làm chủ tiếng Anh. Chọn đường đua của bạn — mỗi thử thách là một kỹ năng mới.</p>
+            <a class="hero-cta" href="#game-cards">CHỌN CHẾ ĐỘ <span aria-hidden="true">↓</span></a>
+            <div class="hero-stats">
+              <div><strong>08</strong><span>CHẶNG ĐƯỜNG</span></div>
+              <i></i>
+              <div><strong>03</strong><span>VAI TRÒ ĐẤU TRẬN</span></div>
+              <i></i>
+              <div><strong>A2–B1</strong><span>TRÌNH ĐỘ</span></div>
+            </div>
+          </div>
+          <div class="hero-art" aria-label="Minh họa hành trình xuyên Việt">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="route-label route-start"><span>START</span><strong>BA CHÚC</strong></div>
+            <div class="route-label route-finish"><span>FINISH</span><strong>HÀ NỘI</strong></div>
+            <div class="route-path"><span class="route-dot dot-one"></span><span class="route-dot dot-two"></span><span class="route-dot dot-three"></span></div>
+            <div class="hero-car" aria-hidden="true">🏎️</div>
+            <div class="distance-chip"><span>✦</span> 1.950 KM <small> · XUYÊN VIỆT</small></div>
+            <div class="art-caption">THE GREAT<br>VIETNAM RALLY <span>EST. 2026</span></div>
+          </div>
+        </section>
+
+        <section class="game-section" id="game-cards">
+          <div class="section-heading">
+            <div><div class="eyebrow"><span class="eyebrow-line"></span> CHỌN CUỘC CHƠI</div><h2>Hai đấu trường. <span>Một mục tiêu.</span></h2></div>
+            <p>Học tiếng Anh bằng cách<br>thực sự sử dụng nó.</p>
+          </div>
+          <div class="game-grid">
+            <article class="game-card rally-card">
+              <div class="card-topline"><span class="mode-number">01 / SOLO</span><span class="mode-tag">HÀNH TRÌNH XUYÊN VIỆT</span></div>
+              <div class="card-art rally-art">
+                <div class="sun"></div><div class="mountain mountain-back"></div><div class="mountain mountain-front"></div>
+                <div class="mini-road"></div><span class="card-car" aria-hidden="true">🏎️</span>
+                <span class="art-stamp">BA CHÚC <b>→</b> HÀ NỘI</span>
+              </div>
+              <div class="card-content">
+                <div class="card-title-row"><span class="card-icon">↗</span><h3>Rally xuyên Việt</h3></div>
+                <p>Vượt 8 chặng đường, giải câu đố liên môn và tích lũy năng lượng tri thức để về đích Hà Nội.</p>
+                <div class="tag-row"><span>🗺️ ĐỊA LÝ</span><span>⚡ TOÁN & KHOA HỌC</span><span>🔊 LUYỆN NGHE</span></div>
+                <button class="play-button" id="start-rally">BẮT ĐẦU HÀNH TRÌNH <span>→</span></button>
+              </div>
+            </article>
+            <article class="game-card arena-card">
+              <div class="card-topline"><span class="mode-number">02 / TEAM</span><span class="mode-tag">ĐẤU TRƯỜNG TRANH BIỆN</span></div>
+              <div class="card-art arena-art">
+                <div class="arena-ring ring-back"></div><div class="arena-ring ring-front"></div>
+                <span class="fighter fighter-left">V</span><span class="fighter fighter-mid">↔</span><span class="fighter fighter-right">C</span>
+                <span class="arena-label">WORDS<br>WIN ROUNDS</span><span class="arena-spark">✦</span>
+              </div>
+              <div class="card-content">
+                <div class="card-title-row"><span class="card-icon">✳</span><h3>Debate Arena</h3></div>
+                <p>Ba vai trò, ba lượt đấu. Mở luận điểm, phản biện sắc bén và chốt hạ thuyết phục trong trận tranh biện.</p>
+                <div class="tag-row"><span>🎯 LẬP LUẬN</span><span>🛡️ PHẢN BIỆN</span><span>🤝 THUYẾT PHỤC</span></div>
+                <button class="play-button arena-button" id="start-arena">VÀO ĐẤU TRƯỜNG <span>→</span></button>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="how-section" id="how-to-play">
+          <div class="eyebrow"><span class="eyebrow-line"></span> CHƠI ĐỂ HỌC</div>
+          <div class="how-grid">
+            <div><span class="how-num">01</span><h3>Hiểu ngữ cảnh</h3><p>Đọc tình huống thực tế bằng tiếng Anh, không học từ rời rạc.</p></div>
+            <div><span class="how-num">02</span><h3>Chọn cách phản hồi</h3><p>Vận dụng kiến thức liên môn hoặc kỹ năng tranh biện đúng lúc.</p></div>
+            <div><span class="how-num">03</span><h3>Tiến bộ mỗi lượt</h3><p>Nhận phản hồi, tích lũy huy hiệu và luyện nghe bằng giọng đọc.</p></div>
+          </div>
+        </section>
+      </main>
+      <footer><a class="brand footer-brand" href="#"><span class="brand-mark">D3</span><span class="brand-name">ENGLISH<span>RALLY</span></span></a><span>HỌC TIẾNG ANH. CHINH PHỤC MỌI CHẶNG ĐƯỜNG.</span><span>© 2026 D3 TEAM</span></footer>
+    </div>
+
+    <div class="modal-backdrop" id="game-modal" hidden>
+      <section class="game-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" id="close-modal" aria-label="Đóng trò chơi">×</button>
+        <div id="game-content"></div>
+      </section>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
